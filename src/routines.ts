@@ -115,7 +115,7 @@ export class SRPRoutines {
     S: bigint,
   ): Promise<bigint> {
     return arrayBufferToBigInt(
-      await this.hash(
+      await this.hashPadded(
         bigIntToArrayBuffer(A),
         bigIntToArrayBuffer(B),
         bigIntToArrayBuffer(S),
@@ -129,7 +129,7 @@ export class SRPRoutines {
     S: bigint,
   ): Promise<bigint> {
     return arrayBufferToBigInt(
-      await this.hash(
+      await this.hashPadded(
         bigIntToArrayBuffer(A),
         bigIntToArrayBuffer(M1),
         bigIntToArrayBuffer(S),
